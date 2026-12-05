@@ -1,0 +1,33 @@
+{
+  "participant_id": {
+    "Description": "Upstream Subject_ID with '.' replaced by 'x' (BIDS labels are alphanumeric)"
+  },
+  "upstream_id": {
+    "Description": "Upstream Subject_ID as in metadata_EN.csv"
+  },
+  "group": {
+    "Description": "Upstream convention: 'S' = insomnia declared after long-COVID symptoms, 'T' = chronic insomnia without COVID-19 infection"
+  },
+  "age": {
+    "Description": "Upstream Age",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Upstream Sex"
+  },
+  "bmi": {
+    "Description": "Upstream BMI",
+    "Units": "kg/m^2"
+  },
+  "height": {
+    "Description": "Upstream Height",
+    "Units": "cm"
+  },
+  "weight": {
+    "Description": "Upstream Weight",
+    "Units": "kg"
+  },
+  "insomnia_type": {
+    "Description": "Upstream Insomnia_diagnostic (verbatim; n/a = blank ('Nans') upstream)"
+  }
+}

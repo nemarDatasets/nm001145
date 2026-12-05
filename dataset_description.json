@@ -1,0 +1,30 @@
+{
+  "Name": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Hugo Lerogeron",
+    "Anis Aloulou",
+    "Flynn Crosbie",
+    "Miriam Benballa",
+    "Mathieu Berger",
+    "Paul Bouchequet",
+    "Romain Picot-Clemente",
+    "Laurent Heutte",
+    "Mounir Chennaoui",
+    "Alexandre Rouen",
+    "Damien Leger"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.10527276",
+      "URL": "https://zenodo.org/records/10527276"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/10527276"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

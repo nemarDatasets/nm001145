@@ -1,0 +1,58 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+1	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+1-2	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+1-F	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+2	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+2-F	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+Abdomen CaL	RESP	n/a	0.0	100.0	Respiration	25	good	n/a
+Abdomen	RESP	V	0.0	100.0	Respiration	25	good	n/a
+Activity	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+X Axis	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+Y Axis	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+Z Axis	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+C3	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+C3-M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+C4	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+C4-M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+E1	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+E1-M2	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+E2	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+E2-M1	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+ECG	ECG	V	0.0	100.0	ElectroCardioGram	200	good	n/a
+F	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+F3	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+F3-M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+F4	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+F4-M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+Airflow	RESP	n/a	0.0	100.0	Respiration	200	good	n/a
+RIP Flow Cal	RESP	V	0.0	100.0	Respiration	25	good	n/a
+RIP Flow	RESP	n/a	0.0	100.0	Respiration	25	good	n/a
+Resp Rate	RESP	n/a	0.0	100.0	Respiration	25	good	n/a
+Heart Rate	MISC	n/a	0.0	100.0	Miscellaneous	3	good	n/a
+Inductance Abdom	RESP	n/a	0.0	100.0	Respiration	25	good	n/a
+Inductance Thora	RESP	n/a	0.0	100.0	Respiration	25	good	n/a
+Right Leg	EMG	V	0.0	100.0	ElectroMyoGram	200	good	n/a
+Left Leg	EMG	V	0.0	100.0	ElectroMyoGram	200	good	n/a
+K	MISC	n/a	0.0	100.0	Miscellaneous	25	good	n/a
+Flow Limitation	RESP	n/a	0.0	100.0	Respiration	5	good	n/a
+M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+M1M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+Elevation	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+O1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O1-M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O2-M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+Pulse Waveform	MISC	n/a	0.0	100.0	Miscellaneous	75	good	n/a
+PosAngle	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+Pulse	MISC	n/a	0.0	100.0	Miscellaneous	3	good	n/a
+Nasal Pressure	RESP	n/a	0.0	100.0	Respiration	200	good	n/a
+PTT	MISC	s	0.0	100.0	Miscellaneous	75	good	n/a
+PWA	MISC	n/a	0.0	100.0	Miscellaneous	75	good	n/a
+RIP Phase	MISC	n/a	0.0	100.0	Miscellaneous	1	good	n/a
+RIP Sum Cal	RESP	V	0.0	100.0	Respiration	25	good	n/a
+RIP Sum	RESP	V	0.0	100.0	Respiration	25	good	n/a
+Saturation	MISC	n/a	0.0	100.0	Miscellaneous	3	good	n/a
+SpO2 B-B	MISC	n/a	0.0	100.0	Miscellaneous	3	good	n/a
+Thermistance	RESP	V	0.0	100.0	Respiration	200	good	n/a
+Chest	RESP	V	0.0	100.0	Respiration	25	good	n/a

@@ -1,0 +1,19 @@
+{
+  "TaskName": "sleep",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 200.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 33649.995,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 15,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 24,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "Nox A1 (Nox Medical)"
+}

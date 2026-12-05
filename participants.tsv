@@ -1,0 +1,94 @@
+participant_id	upstream_id	group	age	sex	bmi	height	weight	insomnia_type
+sub-S1	S1	long-COVID insomnia (S)	42	F	22.1	170	64	sleep maintenance
+sub-S10	S10	long-COVID insomnia (S)	29	F	23.9	161	62	sleep onset ; sleep maintenance
+sub-S11	S11	long-COVID insomnia (S)	34	F	24.1	168	68	sleep onset
+sub-S12	S12	long-COVID insomnia (S)	46	F	19.8	n/a	n/a	n/a
+sub-S13	S13	long-COVID insomnia (S)	34	M	26.1	175	80	sleep onset ; sleep maintenance
+sub-S14	S14	long-COVID insomnia (S)	41	F	23.5	170	68	sleep maintenance
+sub-S15	S15	long-COVID insomnia (S)	40	F	28.3	167	79	sleep maintenance
+sub-S16	S16	long-COVID insomnia (S)	27	M	18.5	180	60	sleep maintenance
+sub-S17	S17	long-COVID insomnia (S)	39	F	23.2	158	58	sleep maintenance
+sub-S18	S18	long-COVID insomnia (S)	45	F	22.3	168	63	sleep maintenance
+sub-S19	S19	long-COVID insomnia (S)	22	F	19.1	157	47	sleep onset ; sleep maintenance
+sub-S2	S2	long-COVID insomnia (S)	56	F	24.1	168	68	sleep maintenance
+sub-S20	S20	long-COVID insomnia (S)	31	F	22.6	163	60	sleep maintenance
+sub-S21	S21	long-COVID insomnia (S)	46	F	18.4	176	57	sleep maintenance
+sub-S22	S22	long-COVID insomnia (S)	50	F	31.3	160	80	sleep maintenance
+sub-S23	S23	long-COVID insomnia (S)	64	F	22.1	170	64	sleep maintenance
+sub-S24	S24	long-COVID insomnia (S)	34	F	14.5	153	34	sleep maintenance
+sub-S25	S25	long-COVID insomnia (S)	29	F	24.6	160	63	sleep maintenance
+sub-S26	S26	long-COVID insomnia (S)	45	F	20.2	168	57	sleep maintenance
+sub-S27	S27	long-COVID insomnia (S)	50	F	28	169	80	sleep onset ; sleep maintenance
+sub-S28	S28	long-COVID insomnia (S)	48	M	36.3324085083895	174	110	sleep maintenance
+sub-S29	S29	long-COVID insomnia (S)	40	F	19.1	160	49	sleep maintenance
+sub-S3	S3	long-COVID insomnia (S)	36	F	14.5	172	43	sleep maintenance
+sub-S30	S30	long-COVID insomnia (S)	59	F	19.4	167	54	sleep onset ; sleep maintenance
+sub-S31	S31	long-COVID insomnia (S)	36	F	22.4	173	67	sleep maintenance
+sub-S4	S4	long-COVID insomnia (S)	27	M	21.6	185	74	sleep maintenance
+sub-S5	S5	long-COVID insomnia (S)	45	F	25.5	175	78	sleep maintenance
+sub-S6	S6	long-COVID insomnia (S)	50	F	31.3	160	80	sleep maintenance
+sub-S7	S7	long-COVID insomnia (S)	78	F	28.1	159	71	sleep maintenance
+sub-S8	S8	long-COVID insomnia (S)	37	F	23.1	174	70	sleep onset ; sleep maintenance
+sub-S9	S9	long-COVID insomnia (S)	65	M	30	187	105	sleep onset
+sub-T1x1	T1.1	insomnia, no COVID-19 infection (T)	44	F	18.6	164	50	sleep maintenance
+sub-T1x10	T1.10	insomnia, no COVID-19 infection (T)	33	F	24.8	158	62	sleep onset ; sleep maintenance
+sub-T1x11	T1.11	insomnia, no COVID-19 infection (T)	32	F	20.8	170	60	sleep onset ; sleep maintenance
+sub-T1x12	T1.12	insomnia, no COVID-19 infection (T)	52	F	21.8	163	58	sleep maintenance
+sub-T1x13	T1.13	insomnia, no COVID-19 infection (T)	37	M	28.4	172	84	sleep onset
+sub-T1x14	T1.14	insomnia, no COVID-19 infection (T)	38	F	24.2	170	70	sleep onset ; sleep maintenance
+sub-T1x15	T1.15	insomnia, no COVID-19 infection (T)	36	F	24.3	172	72	sleep maintenance
+sub-T1x16	T1.16	insomnia, no COVID-19 infection (T)	27	M	21.4	181	70	sleep maintenance
+sub-T1x17	T1.17	insomnia, no COVID-19 infection (T)	37	F	23.9	161	62	sleep maintenance
+sub-T1x18	T1.18	insomnia, no COVID-19 infection (T)	46	F	23.2	158	58	sleep maintenance
+sub-T1x19	T1.19	insomnia, no COVID-19 infection (T)	26	F	22.3	160	57	sleep maintenance
+sub-T1x2	T1.2	insomnia, no COVID-19 infection (T)	54	F	18.7	170	54	sleep onset ; sleep maintenance
+sub-T1x20	T1.20	insomnia, no COVID-19 infection (T)	33	F	19.1	165	52	sleep maintenance
+sub-T1x21	T1.21	insomnia, no COVID-19 infection (T)	58	F	19.6	163	52	sleep maintenance
+sub-T1x22	T1.22	insomnia, no COVID-19 infection (T)	47	F	28.3	168	80	sleep maintenance
+sub-T1x23	T1.23	insomnia, no COVID-19 infection (T)	62	F	29	166	80	sleep onset ; sleep maintenance
+sub-T1x24	T1.24	insomnia, no COVID-19 infection (T)	34	F	20.5	153	48	sleep maintenance
+sub-T1x25	T1.25	insomnia, no COVID-19 infection (T)	32	F	24.2	170	70	sleep maintenance
+sub-T1x26	T1.26	insomnia, no COVID-19 infection (T)	41	F	19.1	162	50	sleep maintenance
+sub-T1x27	T1.27	insomnia, no COVID-19 infection (T)	50	F	22.1	170	64	sleep onset ; sleep maintenance
+sub-T1x28	T1.28	insomnia, no COVID-19 infection (T)	44	M	27.5	185	94	sleep onset ; sleep maintenance
+sub-T1x29	T1.29	insomnia, no COVID-19 infection (T)	42	F	21	184	71	sleep maintenance
+sub-T1x3	T1.3	insomnia, no COVID-19 infection (T)	39	F	20.1	170	58	sleep maintenance
+sub-T1x30	T1.30	insomnia, no COVID-19 infection (T)	58	F	18.3	170	53	sleep onset ; sleep maintenance
+sub-T1x31	T1.31	insomnia, no COVID-19 infection (T)	38	F	21.8	170	63	sleep maintenance
+sub-T1x4	T1.4	insomnia, no COVID-19 infection (T)	32	M	22.9	182	76	sleep maintenance
+sub-T1x5	T1.5	insomnia, no COVID-19 infection (T)	50	F	23.2	166	64	sleep onset ; sleep maintenance
+sub-T1x6	T1.6	insomnia, no COVID-19 infection (T)	47	F	39.1	160	100	sleep maintenance
+sub-T1x7	T1.7	insomnia, no COVID-19 infection (T)	73	F	37.5	160	96	sleep onset ; sleep maintenance
+sub-T1x8	T1.8	insomnia, no COVID-19 infection (T)	38	F	20.8	155	50	sleep onset ; sleep maintenance
+sub-T1x9	T1.9	insomnia, no COVID-19 infection (T)	58	M	23.9	177	75	sleep maintenance
+sub-T2x1	T2.1	insomnia, no COVID-19 infection (T)	42	F	23.1	174	70	sleep maintenance
+sub-T2x10	T2.10	insomnia, no COVID-19 infection (T)	26	F	21	162	55	sleep onset ; sleep maintenance
+sub-T2x11	T2.11	insomnia, no COVID-19 infection (T)	34	F	20.7	177	65	sleep maintenance
+sub-T2x12	T2.12	insomnia, no COVID-19 infection (T)	50	F	20.4	158	51	sleep maintenance
+sub-T2x13	T2.13	insomnia, no COVID-19 infection (T)	34	M	25.1	184	85	sleep maintenance
+sub-T2x14	T2.14	insomnia, no COVID-19 infection (T)	42	F	22.3	164	60	sleep maintenance
+sub-T2x15	T2.15	insomnia, no COVID-19 infection (T)	39	F	29.9	152	69	sleep onset ; sleep maintenance
+sub-T2x16	T2.16	insomnia, no COVID-19 infection (T)	29	M	25.5	177	80	sleep maintenance
+sub-T2x17	T2.17	insomnia, no COVID-19 infection (T)	38	F	22.8	169	65	sleep maintenance
+sub-T2x18	T2.18	insomnia, no COVID-19 infection (T)	43	F	25.3	164	68	sleep maintenance
+sub-T2x19	T2.19	insomnia, no COVID-19 infection (T)	27	F	18.8	160	48	sleep onset ; sleep maintenance
+sub-T2x2	T2.2	insomnia, no COVID-19 infection (T)	56	F	25.4	155	61	sleep maintenance
+sub-T2x20	T2.20	insomnia, no COVID-19 infection (T)	32	F	19.7	183	66	sleep maintenance
+sub-T2x21	T2.21	insomnia, no COVID-19 infection (T)	58	F	16.2	161	42	sleep maintenance
+sub-T2x22	T2.22	insomnia, no COVID-19 infection (T)	45	F	25.1	174	76	sleep maintenance
+sub-T2x23	T2.23	insomnia, no COVID-19 infection (T)	65	F	31.6	165	86	sleep maintenance
+sub-T2x24	T2.24	insomnia, no COVID-19 infection (T)	34	F	21.1	170	61	sleep maintenance
+sub-T2x25	T2.25	insomnia, no COVID-19 infection (T)	31	F	27.1	174	82	sleep maintenance
+sub-T2x26	T2.26	insomnia, no COVID-19 infection (T)	48	F	19.6	169	56	sleep maintenance
+sub-T2x27	T2.27	insomnia, no COVID-19 infection (T)	45	F	26.9	159	68	sleep onset ; sleep maintenance
+sub-T2x28	T2.28	insomnia, no COVID-19 infection (T)	44	M	27.5	178	87	sleep maintenance
+sub-T2x29	T2.29	insomnia, no COVID-19 infection (T)	42	F	18.3	178	58	sleep maintenance
+sub-T2x3	T2.3	insomnia, no COVID-19 infection (T)	37	F	19.6	175	60	sleep maintenance
+sub-T2x30	T2.30	insomnia, no COVID-19 infection (T)	58	F	22.3	160	57	sleep onset ; sleep maintenance
+sub-T2x31	T2.31	insomnia, no COVID-19 infection (T)	35	F	23.3	172	69	sleep maintenance
+sub-T2x4	T2.4	insomnia, no COVID-19 infection (T)	30	M	21.6	175	66	sleep maintenance
+sub-T2x5	T2.5	insomnia, no COVID-19 infection (T)	47	F	24.8	175	76	sleep maintenance
+sub-T2x6	T2.6	insomnia, no COVID-19 infection (T)	48	F	25.1	174	76	sleep onset ; sleep maintenance
+sub-T2x7	T2.7	insomnia, no COVID-19 infection (T)	72	F	23.4	168	66	sleep onset
+sub-T2x8	T2.8	insomnia, no COVID-19 infection (T)	34	F	19.9	163	53	sleep onset ; sleep maintenance
+sub-T2x9	T2.9	insomnia, no COVID-19 infection (T)	69	M	27.8	177	87	sleep onset ; sleep maintenance

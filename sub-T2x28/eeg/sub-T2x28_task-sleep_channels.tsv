@@ -1,0 +1,36 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+1	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+1-2	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+1-F	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+2	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+2-F	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+Activity	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+X Axis	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+Y Axis	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+Z Axis	MISC	n/a	0.0	100.0	Miscellaneous	20	good	n/a
+C3	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+C3-M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+C4	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+C4-M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+E1	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+E1-M2	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+E2	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+E2-M1	EOG	V	0.0	100.0	ElectroOculoGram	200	good	n/a
+ECG	ECG	V	0.0	100.0	ElectroCardioGram	200	good	n/a
+F	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+F3	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+F3-M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+F4	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+F4-M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+Light	MISC	n/a	0.0	100.0	Miscellaneous	1	good	n/a
+M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+M1M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O1-M2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O2	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+O2-M1	EEG	V	0.0	100.0	ElectroEncephaloGram	200	good	n/a
+Thermocouple	MISC	V	0.0	100.0	Miscellaneous	200	good	n/a
+Voltage (battery	MISC	V	0.0	100.0	Miscellaneous	100	good	n/a
+Voltage (bluetoo	MISC	V	0.0	100.0	Miscellaneous	100	good	n/a
+Voltage (core)	MISC	V	0.0	100.0	Miscellaneous	100	good	n/a

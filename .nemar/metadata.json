@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+  "description": "COVISLEEP is a polysomnography dataset of 93 one-night recordings (about 790 hours in total) from patients with chronic insomnia, acquired with Nox A1 sensors. Thirty-one patients reported insomnia after long-COVID symptoms and 62 had not been infected by COVID-19. Sleep stages were scored by trained sleep physicians according to AASM criteria. This BIDS version is a signal-identical conversion of the Zenodo release.",
+  "methods_description": "One-night polysomnography recorded with Nox A1 sensors at 200 Hz. Channels include EEG, EOG, ECG, leg EMG, respiration and SpO2. Sleep stages were scored by trained sleep physicians following AASM rules, and hypnograms were converted to events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Hugo Lerogeron": {
       "orcid": "0009-0006-4977-3778"
@@ -16,6 +21,28 @@
     "Alexandre Rouen": {},
     "Damien Leger": {}
   },
+  "keywords": [
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep Initiation and Maintenance Disorders",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
+    },
+    {
+      "term": "long COVID"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "chronic insomnia"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.10527276",
@@ -33,14 +60,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "36.03 GB (94 files)"
   ],
@@ -50,29 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "COVISLEEP is a collection of 93 one-night polysomnography recordings (about 790 hours in total) from patients with chronic insomnia, acquired with Nox A1 sensors. Thirty-one patients reported insomnia after long-COVID symptoms and 62 had not been infected with COVID-19. Sleep stages were scored by trained sleep physicians following AASM criteria. The dataset supports study of how long-COVID affects chronic insomnia.",
-  "methods_description": "One-night polysomnography was recorded with Nox A1 sensors at 200 Hz. Channels include EEG, EOG, ECG, leg EMG, respiration and miscellaneous signals such as SpO2 and pulse rate. Sleep staging was done by trained sleep physicians according to AASM rules. The BIDS conversion kept EDF samples bit-exact and dropped impedance, battery, audio and snoring channels.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "polysomnography"
-    },
-    {
-      "term": "Sleep Initiation and Maintenance Disorders",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
-    },
-    {
-      "term": "long COVID"
-    },
-    {
-      "term": "sleep staging"
-    },
-    {
-      "term": "insomnia"
-    }
-  ],
-  "source_hash": "332dfc35500cebeed5da31a0ac6c62c0ecc794b806b5afcb6954ed1c63613269"
+  "source_hash": "aec1b7cfc7f58574da7113e59d44582b48f586a3cdb7b4378906e2664c843b67"
 }

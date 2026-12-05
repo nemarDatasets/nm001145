@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hugo Lerogeron": {
+      "orcid": "0009-0006-4977-3778"
+    },
+    "Anis Aloulou": {},
+    "Flynn Crosbie": {},
+    "Miriam Benballa": {},
+    "Mathieu Berger": {},
+    "Paul Bouchequet": {},
+    "Romain Picot-Clemente": {},
+    "Laurent Heutte": {},
+    "Mounir Chennaoui": {},
+    "Alexandre Rouen": {},
+    "Damien Leger": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10527276",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001145",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001145",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36.03 GB (94 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "COVISLEEP is a collection of 93 one-night polysomnography recordings (about 790 hours in total) from patients with chronic insomnia, acquired with Nox A1 sensors. Thirty-one patients reported insomnia after long-COVID symptoms and 62 had not been infected with COVID-19. Sleep stages were scored by trained sleep physicians following AASM criteria. The dataset supports study of how long-COVID affects chronic insomnia.",
+  "methods_description": "One-night polysomnography was recorded with Nox A1 sensors at 200 Hz. Channels include EEG, EOG, ECG, leg EMG, respiration and miscellaneous signals such as SpO2 and pulse rate. Sleep staging was done by trained sleep physicians according to AASM rules. The BIDS conversion kept EDF samples bit-exact and dropped impedance, battery, audio and snoring channels.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Sleep Initiation and Maintenance Disorders",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007319"
+    },
+    {
+      "term": "long COVID"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "insomnia"
+    }
+  ],
+  "source_hash": "332dfc35500cebeed5da31a0ac6c62c0ecc794b806b5afcb6954ed1c63613269"
+}

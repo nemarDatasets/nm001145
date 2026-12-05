@@ -1,12 +1,23 @@
 {
   "onset": {
-    "Description": "Seconds from the start of the recording: upstream hypnogram clock time minus the EDF start time (modulo 24 h)"
+    "Description": "Seconds from the start of the recording: upstream hypnogram clock time minus the EDF start time (modulo 24 h)",
+    "LongName": "Event onset",
+    "Units": "s"
   },
   "duration": {
-    "Description": "30 s scoring epoch (AASM)"
+    "Description": "30 s scoring epoch (AASM)",
+    "LongName": "Event duration",
+    "Units": "s"
   },
   "trial_type": {
-    "Description": "Upstream 'Sleep Stage' (Wake, N1, N2, N3, REM; n/a = blank upstream)"
+    "Description": "Upstream 'Sleep Stage' (Wake, N1, N2, N3, REM; n/a = blank upstream)",
+    "LongName": "Event category",
+    "Levels": {
+      "N1": "Sleep stage N1: NREM stage N1 epoch of the AASM sleep staging.",
+      "N2": "Sleep stage N2: NREM stage N2 epoch of the AASM sleep staging.",
+      "N3": "Sleep stage N3: NREM stage N3 epoch of the AASM sleep staging.",
+      "Wake": "Wake epoch of the sleep staging; staging was performed by trained sleep physicians following the AASM guidelines."
+    }
   },
   "epoch_id": {
     "Description": "Upstream 'Epoch ID'"

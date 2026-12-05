@@ -1,0 +1,47 @@
+{
+  "dataset_id": "nm001145",
+  "sources": [
+    {
+      "url": "https://zenodo.org/records/10527276",
+      "note": "COVISLEEP Zenodo record description, retrieved 2026-12-05 via the Zenodo API"
+    }
+  ],
+  "trial_type": {
+    "Wake": {
+      "name": "Wake",
+      "description": "Wake epoch of the sleep staging; staging was performed by trained sleep physicians following the AASM guidelines.",
+      "source": "Zenodo record: \"Sleep staging was performed by trained sleep physicians for each recording following the AASM guidelines.\" and \"Each CSV file contains the sleep stages, with its corresponding epoch ID and time.\""
+    },
+    "N1": {
+      "name": "Sleep stage N1",
+      "description": "NREM stage N1 epoch of the AASM sleep staging.",
+      "source": "Zenodo record: \"Sleep staging was performed by trained sleep physicians for each recording following the AASM guidelines.\""
+    },
+    "N2": {
+      "name": "Sleep stage N2",
+      "description": "NREM stage N2 epoch of the AASM sleep staging.",
+      "source": "Zenodo record: \"Sleep staging was performed by trained sleep physicians for each recording following the AASM guidelines.\""
+    },
+    "N3": {
+      "name": "Sleep stage N3",
+      "description": "NREM stage N3 epoch of the AASM sleep staging.",
+      "source": "Zenodo record: \"Sleep staging was performed by trained sleep physicians for each recording following the AASM guidelines.\""
+    },
+    "REM": {
+      "name": "REM sleep",
+      "description": "REM epoch of the AASM sleep staging.",
+      "source": "Zenodo record: \"Sleep staging was performed by trained sleep physicians for each recording following the AASM guidelines.\""
+    },
+    "?veil": {
+      "name": "?veil",
+      "description": "not documented upstream",
+      "source": "Zenodo record 10527276 lists the staging as following the AASM guidelines and does not name this label."
+    }
+  },
+  "columns": {
+    "epoch_id": {
+      "Description": "Epoch ID of the sleep-stage annotation, as stored in the upstream annotation CSV.",
+      "source": "Zenodo record: \"Each CSV file contains the sleep stages, with its corresponding epoch ID and time.\""
+    }
+  }
+}

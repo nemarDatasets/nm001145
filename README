@@ -41,3 +41,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 ## At a glance
 
 - 93 participant(s); 93 EEG recording(s); task(s): sleep; device (sidecar): n/a Nox A1 (Nox Medical); sampling 200.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Events
+The `*_events.tsv` files hold the event markers and scored annotations of the recordings. The `*_events.json` files document the columns and the event codes. Every code meaning is taken from the upstream record, paper or files listed in `code/events_code_table.json`, which quotes the sentence or file each meaning comes from; a code whose meaning the upstream material does not state is kept as recorded and described as "not documented upstream".
+<!-- enrich_events -->

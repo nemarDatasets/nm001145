@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
-  "description": "COVISLEEP is a polysomnography dataset of 93 one-night recordings (about 790 hours in total) from patients with chronic insomnia, acquired with Nox A1 sensors. Thirty-one patients reported insomnia after long-COVID symptoms and 62 had not been infected by COVID-19. Sleep stages were scored by trained sleep physicians according to AASM criteria. This BIDS version is a signal-identical conversion of the Zenodo release.",
-  "methods_description": "One-night polysomnography recorded with Nox A1 sensors at 200 Hz. Channels include EEG, EOG, ECG, leg EMG, respiration and SpO2. Sleep stages were scored by trained sleep physicians following AASM rules, and hypnograms were converted to events.tsv.",
+  "description": "COVISLEEP is a BIDS-formatted collection of overnight polysomnography recordings from 93 adults with chronic insomnia. Thirty-one participants developed insomnia after long-COVID symptoms, and 62 had chronic insomnia without COVID-19 infection. Recordings were acquired with Nox A1 sensors and total 790.1 hours. Sleep stages were scored by trained sleep physicians following AASM guidelines. The dataset supports research on the impact of long-COVID on sleep and on automatic sleep staging.",
+  "methods_description": "Each participant contributed one overnight polysomnography recording acquired with Nox A1 sensors (Nox Medical), with sampling rates of about 200 or 250 Hz and 30 to 67 channels (EEG, EOG, ECG, EMG, respiration). Trained sleep physicians scored sleep stages in 30 s epochs following AASM guidelines. Hypnograms were converted to BIDS events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "sleep staging"
     },
     {
-      "term": "chronic insomnia"
+      "term": "insomnia"
     }
   ],
   "related_identifiers": [
@@ -58,6 +58,11 @@
       "identifier": "https://nemar.org/dataset/nm001145",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1080/19585969.2023.2222714",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,8 +76,9 @@
   "formats": [
     ".edf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "aec1b7cfc7f58574da7113e59d44582b48f586a3cdb7b4378906e2664c843b67"
+  "source_hash": "2581b41a1a2c68fd48eb4329541f0d102a58a432d1c712d15db19f9af71dd5f1"
 }

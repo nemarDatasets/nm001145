@@ -16,15 +16,21 @@
     "Alexandre Rouen",
     "Damien Leger"
   ],
+  "EthicsApprovals": [
+    "The survey has been approved by the Ethic committee (CPP Ile de France 2) under the reference 2018-05-06-RIPH 2° and the data were protected and anonymized according to the recommendations of the CNIL (Comission Nationale Informatique et Liberté)."
+  ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.10527276",
-      "URL": "https://zenodo.org/records/10527276"
+      "URL": "https://zenodo.org/records/10527276",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/10527276"
+    "https://zenodo.org/records/10527276",
+    "https://doi.org/10.1080/19585969.2023.2222714",
+    "https://theses.hal.science/tel-04473674v1"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

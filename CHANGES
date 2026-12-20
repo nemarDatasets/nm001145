@@ -1,7 +1,11 @@
-1.0.2 2026-12-05
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.3	2026-12-20
+  - README.md replaces README; added Dataset counts, File layout and Ethics sections; corrected channel, sampling-frequency and event-label statements to match the sidecars on disk.
+  - dataset_description.json: added EthicsApprovals (Rouen et al. 2023, CPP Ile de France 2, ref. 2018-05-06-RIPH 2°); added Rouen et al. 2023 and Lerogeron 2023 to ReferencesAndLinks; pinned SourceDatasets Version to "1".
+  - LICENSE added (NEMAR CC-BY-4.0 publication text).
 
-1.0.1 2026-12-05
+1.0.2	2026-12-05
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -9,6 +13,5 @@
   - added conditional licence and ethics status section.
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
-
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - NEMAR BIDS conversion of Zenodo record 10527276 (non-physiological channels and audio removed; hypnograms as events.tsv).

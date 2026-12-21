@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
-  "description": "COVISLEEP is a BIDS-formatted collection of overnight polysomnography recordings from 93 adults with chronic insomnia. Thirty-one participants reported insomnia following long-COVID and 62 had chronic insomnia without COVID-19 infection. Each participant contributed one night recorded with Nox A1 sensors, totaling 790.1 hours, with AASM sleep staging by trained sleep physicians provided as 30-second epoch events.",
-  "methods_description": "Overnight polysomnography was recorded with Nox A1 sensors (Nox Medical), with sampling rates mainly 200 or 250 Hz and EEG, EOG, ECG, EMG, respiratory and miscellaneous channels. Sleep staging by trained physicians followed AASM guidelines in 30 s epochs. Upstream hypnogram CSVs were converted to BIDS events with onsets in seconds from recording start.",
+  "description": "COVISLEEP is a BIDS-formatted collection of overnight polysomnography recordings from 93 adults with chronic insomnia. Thirty-one participants developed insomnia after long-COVID and 62 had chronic insomnia without COVID-19 infection. Recordings were acquired with Nox A1 sensors and include sleep stage annotations scored by sleep physicians following AASM guidelines, supporting investigation of long-COVID effects on insomnia.",
+  "methods_description": "One overnight polysomnography recording per participant was acquired with Nox A1 sensors (Nox Medical), with EEG, EOG, ECG, EMG and respiratory channels at mainly 200 or 250 Hz. Sleep staging in 30 s epochs was performed by trained sleep physicians following AASM guidelines.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,10 +37,10 @@
       "term": "long COVID"
     },
     {
-      "term": "sleep staging"
+      "term": "insomnia"
     },
     {
-      "term": "insomnia"
+      "term": "sleep staging"
     }
   ],
   "related_identifiers": [
@@ -62,7 +62,7 @@
     {
       "identifier": "10.1080/19585969.2023.2222714",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -81,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "06fcf8b71d7542c66606bead5e38ce8e42146161a1c3b97761335b909ec935b2"
+  "source_hash": "1a75f77ba916c4e6e46f0c4e3e16cf224b535aefde865d6a0ab13c6ada85d9a2"
 }

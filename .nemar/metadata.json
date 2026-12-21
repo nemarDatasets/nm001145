@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.",
-  "description": "COVISLEEP is a BIDS-formatted collection of overnight polysomnography recordings from 93 adults with chronic insomnia. Thirty-one participants developed insomnia after long-COVID symptoms, and 62 had chronic insomnia without COVID-19 infection. Recordings were acquired with Nox A1 sensors and total 790.1 hours. Sleep stages were scored by trained sleep physicians following AASM guidelines. The dataset supports research on the impact of long-COVID on sleep and on automatic sleep staging.",
-  "methods_description": "Each participant contributed one overnight polysomnography recording acquired with Nox A1 sensors (Nox Medical), with sampling rates of about 200 or 250 Hz and 30 to 67 channels (EEG, EOG, ECG, EMG, respiration). Trained sleep physicians scored sleep stages in 30 s epochs following AASM guidelines. Hypnograms were converted to BIDS events files.",
+  "description": "COVISLEEP is a BIDS-formatted collection of overnight polysomnography recordings from 93 adults with chronic insomnia. Thirty-one participants reported insomnia following long-COVID and 62 had chronic insomnia without COVID-19 infection. Each participant contributed one night recorded with Nox A1 sensors, totaling 790.1 hours, with AASM sleep staging by trained sleep physicians provided as 30-second epoch events.",
+  "methods_description": "Overnight polysomnography was recorded with Nox A1 sensors (Nox Medical), with sampling rates mainly 200 or 250 Hz and EEG, EOG, ECG, EMG, respiratory and miscellaneous channels. Sleep staging by trained physicians followed AASM guidelines in 30 s epochs. Upstream hypnogram CSVs were converted to BIDS events with onsets in seconds from recording start.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
   },
   "keywords": [
     {
-      "term": "polysomnography"
+      "term": "EEG"
     },
     {
-      "term": "EEG"
+      "term": "polysomnography"
     },
     {
       "term": "Sleep Initiation and Maintenance Disorders",
@@ -62,7 +62,7 @@
     {
       "identifier": "10.1080/19585969.2023.2222714",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -75,10 +75,11 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2581b41a1a2c68fd48eb4329541f0d102a58a432d1c712d15db19f9af71dd5f1"
+  "source_hash": "06fcf8b71d7542c66606bead5e38ce8e42146161a1c3b97761335b909ec935b2"
 }

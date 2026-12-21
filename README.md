@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001145-blue)](https://doi.org/10.82901/nemar.nm001145)
+
 # COVISLEEP: A sleep dataset to investigate the impact of long-COVID on chronic insomnia.
 
 ## What this dataset is

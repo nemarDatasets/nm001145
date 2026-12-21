@@ -31,11 +31,6 @@
       "name": "REM sleep",
       "description": "REM epoch of the AASM sleep staging.",
       "source": "Zenodo record: \"Sleep staging was performed by trained sleep physicians for each recording following the AASM guidelines.\""
-    },
-    "?veil": {
-      "name": "?veil",
-      "description": "not documented upstream",
-      "source": "Zenodo record 10527276 lists the staging as following the AASM guidelines and does not name this label."
     }
   },
   "columns": {

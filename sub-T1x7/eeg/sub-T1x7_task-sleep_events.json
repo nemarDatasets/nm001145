@@ -17,7 +17,7 @@
       "N2": "Sleep stage N2: NREM stage N2 epoch of the AASM sleep staging.",
       "N3": "Sleep stage N3: NREM stage N3 epoch of the AASM sleep staging.",
       "REM": "REM sleep: REM epoch of the AASM sleep staging.",
-      "?veil": "not documented upstream"
+      "Wake": "Wake epoch of the sleep staging; staging was performed by trained sleep physicians following the AASM guidelines."
     }
   },
   "epoch_id": {

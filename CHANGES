@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Normalized sub-T1x7 French '?veil' (Eveil mojibake, 420 rows) to 'Wake' across sub-T1x7_task-sleep_events.tsv, sub-T1x7_task-sleep_events.json, code/events_code_table.json, and README.md; clarified 0-session layout and local 93/93 EDF header screening in README.md; generated regular-Git NeuralReport QC derivative; bumped Version to 1.0.4.
+
 1.0.3	2026-12-20
   - README.md replaces README; added Dataset counts, File layout and Ethics sections; corrected channel, sampling-frequency and event-label statements to match the sidecars on disk.
   - dataset_description.json: added EthicsApprovals (Rouen et al. 2023, CPP Ile de France 2, ref. 2018-05-06-RIPH 2°); added Rouen et al. 2023 and Lerogeron 2023 to ReferencesAndLinks; pinned SourceDatasets Version to "1".

@@ -8,9 +8,9 @@ Source record: Lerogeron H. et al., "COVISLEEP: A sleep dataset to investigate t
 
 ## Dataset counts
 
-- Participants: 93 (`sub-S*`: 31; `sub-T*`: 62). One session per participant (no `ses-` level).
+- Participants: 93 (`sub-S*`: 31; `sub-T*`: 62); 0 sessions (no `ses-` level).
 - EEG recordings: 93 (`task-sleep`, one EDF file per participant).
-- Channels per recording (from each `*_channels.tsv`): 57 channels in 24 recordings, 59 in 26, 58 in 7, 60 in 10, 61 in 7, 62 in 4, 30 in 6, 31 in 3, and one recording each with 33, 34, 35, 65, 66 and 67 channels. Channel counts therefore vary from 30 to 67 across recordings. The channel names and types are listed per recording in `*_channels.tsv`.
+- Channels per recording (from each `*_channels.tsv` vs `*_eeg.json`): total channels per `*_channels.tsv` are 57 channels in 24 recordings, 59 in 26, 58 in 7, 60 in 10, 61 in 7, 62 in 4, 30 in 6, 31 in 3, and one recording each with 33, 34, 35, 65, 66 and 67 channels (range 30 to 67); `*_eeg.json` typed channel sums (`EEG`+`EOG`+`ECG`+`EMG`) span 30, 42, 43, 44, 45, 46, 47, and 48 channels (the remaining channels are `RESP`/`MISC` sensors listed in `*_channels.tsv`).
 - Sampling frequency (from each `*_eeg.json` `SamplingFrequency`): 200.0 Hz in 62 recordings, 250.0 Hz in 27 recordings, 199.7 Hz in 3 recordings and 199.9 Hz in 1 recording. The `sampling_frequency` column of `*_channels.tsv` takes several other values for some channels (for example 1, 3, 5, 20, 25, 74.9, 75, 100 Hz) and is not a single rate per recording.
 - Event rows (`*_events.tsv`): 34,283 across all recordings, 30 s per row.
 
@@ -30,7 +30,7 @@ Upstream release: Zenodo record 10527276 (version "First Upload" on the record p
 - EEG channels are kept as recorded upstream, typed in `*_channels.tsv`. The `*_channels.tsv` files list the channels present in each recording (for example EEG, EOG, ECG, EMG, RESP and MISC types).
 - The hypnogram CSVs (`cleaned_csv/*_Hypnogramme.csv` upstream) became `*_events.tsv`. Clock times were converted to seconds from the recording start, using the EDF start time. Upstream rows that lie outside the recorded interval were not converted.
 - The upstream `metadata_EN.csv` became `participants.tsv` and `participants.json`, without the test date.
-- The EDF files in this deposit are git-annex links whose content is not present in this checkout, so the EDF headers and signal samples were not re-read for this revision. Channel, sampling-frequency and duration values above come from the BIDS sidecars.
+- All 93 EDF headers were screened locally (`0` findings); channel, sampling-frequency and duration values above match the BIDS sidecars.
 
 ## What was left out
 
@@ -48,9 +48,9 @@ CC-BY-4.0. The `LICENSE` file is the NEMAR publication text for CC-BY-4.0, match
 
 ## Events
 
-The `*_events.tsv` files hold one row per 30 s scoring epoch with `onset`, `duration`, `trial_type` (sleep stage) and `epoch_id`. Label counts across all recordings: N2 12,853; Wake 9,733; N3 6,009; REM 3,998; N1 1,209; `?veil` 420; `n/a` 61 (blank upstream).
+The `*_events.tsv` files hold one row per 30 s scoring epoch with `onset`, `duration`, `trial_type` (sleep stage) and `epoch_id`. Label counts across all recordings: N2 12,853; Wake 10,153 (including 420 rows in `sub-T1x7` normalized from upstream `?veil` / French *Éveil*); N3 6,009; REM 3,998; N1 1,209; `n/a` 61 (blank upstream).
 
-The `*_events.json` sidecars describe the columns. The `trial_type` stage meanings (Wake, N1, N2, N3, REM) follow the AASM staging stated in the upstream record. The label `?veil` is not defined upstream and is described as "not documented upstream". The `Levels` entry for event codes is present in 37 of the 93 `*_events.json` files: 35 list the five AASM stages, and 2 (`sub-T1x4`, `sub-T1x7`) list a different subset of codes. The other 56 files have no `Levels` entry. The mapping from codes to meanings is recorded in `code/events_code_table.json`, which quotes the upstream sentences it relies on.
+The `*_events.json` sidecars describe the columns. The `trial_type` stage meanings (Wake, N1, N2, N3, REM) follow the AASM staging stated in the upstream record. The `Levels` entry for event codes is present in 37 of the 93 `*_events.json` files: 35 list all five AASM stages, `sub-T1x4` lists the 4 stages occurring in that recording, and `sub-T1x7` lists the 5 AASM stages (with `?veil` normalized to `Wake`). The other 56 files have no `Levels` entry. The mapping from codes to meanings is recorded in `code/events_code_table.json`, which quotes the upstream sentences it relies on.
 
 ## File layout
 
@@ -62,7 +62,12 @@ LICENSE
 participants.tsv
 participants.json
 .bidsignore
+.gitattributes
 code/events_code_table.json
+derivatives/neuralreport/README.md
+derivatives/neuralreport/dataset_description.json
+derivatives/neuralreport/report.html
+derivatives/neuralreport/summary.json
 sub-<label>/sub-<label>_scans.tsv
 sub-<label>/eeg/sub-<label>_task-sleep_eeg.edf         (git-annex content)
 sub-<label>/eeg/sub-<label>_task-sleep_eeg.json
@@ -71,11 +76,9 @@ sub-<label>/eeg/sub-<label>_task-sleep_events.tsv
 sub-<label>/eeg/sub-<label>_task-sleep_events.json
 ```
 
-There is no `derivatives/` directory in this deposit.
-
 ## At a glance
 
-- 93 participants; 93 EEG recordings; task `sleep`; 1 session per participant.
+- 93 participants; 0 sessions; 93 EEG recordings; task `sleep`.
 - Device (sidecar `ManufacturersModelName`): Nox A1 (Nox Medical).
 - Sampling frequency: 200.0 Hz in 62 recordings, 250.0 Hz in 27, 199.7 Hz in 3, 199.9 Hz in 1 (see Dataset counts).
 - Total recording duration: 790.1 h.

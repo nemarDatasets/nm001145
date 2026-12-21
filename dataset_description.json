@@ -32,5 +32,6 @@
     "https://theses.hal.science/tel-04473674v1"
   ],
   "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001145"
 }
